@@ -1,0 +1,43 @@
+2025-12-29 11:24:00,993 - __main__ - INFO - 日志系统初始化完成
+2025-12-29 11:24:00,997 - __main__ - INFO - NER配置加载成功: configs/ner_config.yaml
+2025-12-29 11:24:01,133 - __main__ - INFO - DeepSeek提取器初始化成功
+2025-12-29 11:24:01,137 - src.domain.geopolymer_ontology - INFO - 加载本体文件: materials.yaml
+2025-12-29 11:24:01,140 - src.domain.geopolymer_ontology - INFO - 加载本体文件: properties.yaml
+2025-12-29 11:24:01,144 - src.domain.geopolymer_ontology - INFO - 加载本体文件: processes.yaml
+2025-12-29 11:24:01,145 - __main__ - INFO - 所有组件初始化完成
+2025-12-29 11:24:01,145 - __main__ - INFO - 输出目录创建完成: ./outputs
+2025-12-29 11:24:03,077 - __main__ - INFO - 找到 5 个PDF文件
+2025-12-29 11:24:03,077 - __main__ - INFO - 开始处理: A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 11:24:03,077 - __main__ - INFO - 开始处理PDF文件: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 11:24:03,079 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 11:24:03,160 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 11:24:04,194 - __main__ - INFO - 解析结果: 9 页文本
+2025-12-29 11:24:04,195 - __main__ - INFO - 解析结果: 0 个表格
+2025-12-29 11:24:04,232 - __main__ - INFO - 开始DeepSeek提取，文本长度: 38547 字符
+2025-12-29 11:24:04,237 - src.llm_extractor - INFO - 处理第1/4段文本，长度: 13201字符
+2025-12-29 11:24:05,209 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-29 11:24:05,211 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 404 - {'error': {'message': 'The model `deepseek-chat` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': 'd2011381-95c6-97c8-b581-6e4e98c7e2ce'}
+2025-12-29 11:24:05,211 - __main__ - ERROR - DeepSeek提取失败: 'DeepSeekExtractor' object has no attribute 'normalize_llm_entities'
+2025-12-29 11:24:05,226 - __main__ - INFO - PDF处理完成: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 11:24:05,227 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 11:24:05,227 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 11:24:05,227 - __main__ - INFO - 完成处理: A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 11:24:05,227 - __main__ - INFO - 开始处理: Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 11:24:05,227 - __main__ - INFO - 开始处理PDF文件: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 11:24:05,228 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 11:24:05,256 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 11:24:06,111 - __main__ - INFO - 解析结果: 8 页文本
+2025-12-29 11:24:06,111 - __main__ - INFO - 解析结果: 5 个表格
+2025-12-29 11:24:06,149 - __main__ - INFO - 开始DeepSeek提取，文本长度: 38837 字符
+2025-12-29 11:24:06,153 - src.llm_extractor - INFO - 处理第1/4段文本，长度: 13707字符
+2025-12-29 11:24:06,209 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-29 11:24:06,210 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 404 - {'error': {'message': 'The model `deepseek-chat` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': '954647ac-787f-9d88-95e9-5e0aa02740a8'}
+2025-12-29 11:24:06,210 - __main__ - ERROR - DeepSeek提取失败: 'DeepSeekExtractor' object has no attribute 'normalize_llm_entities'
+2025-12-29 11:24:06,225 - __main__ - INFO - PDF处理完成: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 11:24:06,225 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 11:24:06,226 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 11:24:06,226 - __main__ - INFO - 完成处理: Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 11:24:06,226 - __main__ - INFO - 开始处理: Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 11:24:06,226 - __main__ - INFO - 开始处理PDF文件: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 11:24:06,228 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 11:24:06,279 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf

@@ -1,0 +1,66 @@
+2025-12-29 09:36:36,747 - __main__ - INFO - 日志系统初始化完成
+2025-12-29 09:36:36,751 - __main__ - INFO - NER配置加载成功: configs/ner_config.yaml
+2025-12-29 09:36:42,173 - __main__ - INFO - DeepSeek提取器初始化成功
+2025-12-29 09:36:42,179 - src.domain.geopolymer_ontology - INFO - 加载本体文件: materials.yaml
+2025-12-29 09:36:42,183 - src.domain.geopolymer_ontology - INFO - 加载本体文件: properties.yaml
+2025-12-29 09:36:42,188 - src.domain.geopolymer_ontology - INFO - 加载本体文件: processes.yaml
+2025-12-29 09:36:42,188 - __main__ - INFO - 所有组件初始化完成
+2025-12-29 09:36:42,189 - __main__ - INFO - 输出目录创建完成: ./outputs
+2025-12-29 09:37:52,641 - __main__ - INFO - 找到 4 个PDF文件
+2025-12-29 09:37:52,641 - __main__ - INFO - 开始处理: Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 09:37:52,641 - __main__ - INFO - 开始处理PDF文件: D:\geopolymer_extractor_2.0\data\pdfs_raw\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 09:37:52,650 - src.pipeline.pdf_parser - INFO - 正在提取文本: D:\geopolymer_extractor_2.0\data\pdfs_raw\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 09:37:52,712 - src.pipeline.pdf_parser - INFO - 正在提取表格: D:\geopolymer_extractor_2.0\data\pdfs_raw\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 09:37:53,507 - __main__ - INFO - 解析结果: 8 页文本
+2025-12-29 09:37:53,508 - __main__ - INFO - 解析结果: 5 个表格
+2025-12-29 09:37:53,512 - __main__ - ERROR - 处理PDF时出错: 'GeopolymerKnowledgeExtractor' object has no attribute '_normalize_entities'
+Traceback (most recent call last):
+  File "d:\geopolymer_extractor_2.0\main.py", line 210, in extract_from_pdf
+    normalized_entities = self._normalize_entities(page_entities)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeopolymerKnowledgeExtractor' object has no attribute '_normalize_entities'
+2025-12-29 09:37:53,514 - __main__ - INFO - 完成处理: Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 09:37:53,515 - __main__ - INFO - 开始处理: Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 09:37:53,515 - __main__ - INFO - 开始处理PDF文件: D:\geopolymer_extractor_2.0\data\pdfs_raw\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 09:37:53,521 - src.pipeline.pdf_parser - INFO - 正在提取文本: D:\geopolymer_extractor_2.0\data\pdfs_raw\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 09:37:53,587 - src.pipeline.pdf_parser - INFO - 正在提取表格: D:\geopolymer_extractor_2.0\data\pdfs_raw\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 09:37:55,978 - __main__ - INFO - 解析结果: 16 页文本
+2025-12-29 09:37:55,978 - __main__ - INFO - 解析结果: 0 个表格
+2025-12-29 09:37:55,982 - __main__ - ERROR - 处理PDF时出错: 'GeopolymerKnowledgeExtractor' object has no attribute '_normalize_entities'
+Traceback (most recent call last):
+  File "d:\geopolymer_extractor_2.0\main.py", line 210, in extract_from_pdf
+    normalized_entities = self._normalize_entities(page_entities)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeopolymerKnowledgeExtractor' object has no attribute '_normalize_entities'
+2025-12-29 09:37:55,983 - __main__ - INFO - 完成处理: Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 09:37:55,983 - __main__ - INFO - 开始处理: Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 09:37:55,983 - __main__ - INFO - 开始处理PDF文件: D:\geopolymer_extractor_2.0\data\pdfs_raw\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 09:37:55,990 - src.pipeline.pdf_parser - INFO - 正在提取文本: D:\geopolymer_extractor_2.0\data\pdfs_raw\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 09:37:56,069 - src.pipeline.pdf_parser - INFO - 正在提取表格: D:\geopolymer_extractor_2.0\data\pdfs_raw\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 09:37:59,325 - __main__ - INFO - 解析结果: 16 页文本
+2025-12-29 09:37:59,325 - __main__ - INFO - 解析结果: 5 个表格
+2025-12-29 09:37:59,330 - __main__ - ERROR - 处理PDF时出错: 'GeopolymerKnowledgeExtractor' object has no attribute '_normalize_entities'
+Traceback (most recent call last):
+  File "d:\geopolymer_extractor_2.0\main.py", line 210, in extract_from_pdf
+    normalized_entities = self._normalize_entities(page_entities)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeopolymerKnowledgeExtractor' object has no attribute '_normalize_entities'
+2025-12-29 09:37:59,330 - __main__ - INFO - 完成处理: Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 09:37:59,331 - __main__ - INFO - 开始处理: The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 09:37:59,331 - __main__ - INFO - 开始处理PDF文件: D:\geopolymer_extractor_2.0\data\pdfs_raw\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 09:37:59,337 - src.pipeline.pdf_parser - INFO - 正在提取文本: D:\geopolymer_extractor_2.0\data\pdfs_raw\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 09:37:59,377 - src.pipeline.pdf_parser - INFO - 正在提取表格: D:\geopolymer_extractor_2.0\data\pdfs_raw\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 09:38:00,615 - __main__ - INFO - 解析结果: 10 页文本
+2025-12-29 09:38:00,615 - __main__ - INFO - 解析结果: 1 个表格
+2025-12-29 09:38:00,619 - __main__ - ERROR - 处理PDF时出错: 'GeopolymerKnowledgeExtractor' object has no attribute '_normalize_entities'
+Traceback (most recent call last):
+  File "d:\geopolymer_extractor_2.0\main.py", line 210, in extract_from_pdf
+    normalized_entities = self._normalize_entities(page_entities)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeopolymerKnowledgeExtractor' object has no attribute '_normalize_entities'
+2025-12-29 09:38:00,619 - __main__ - INFO - 完成处理: The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 09:38:00,620 - src.processing.excel_exporter - INFO - 开始导出Excel文件: outputs/tables\geopolymer_knowledge_20251229_093800.xlsx
+2025-12-29 09:38:00,620 - src.processing.excel_exporter - INFO - 规则实体数据: 0
+2025-12-29 09:38:00,620 - src.processing.excel_exporter - INFO - LLM实体数据: 0
+2025-12-29 09:38:00,620 - src.processing.excel_exporter - INFO - 总关系数据: 0
+2025-12-29 09:38:00,644 - src.processing.excel_exporter - INFO - Excel文件已导出: outputs/tables\geopolymer_knowledge_20251229_093800.xlsx

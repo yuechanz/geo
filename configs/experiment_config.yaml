@@ -1,0 +1,50 @@
+# 实验配置
+experiment:
+  name: "geopolymer_knowledge_extraction"
+  description: "碱激发地聚物知识抽取方法对比实验"
+  version: "1.0"
+
+# 数据配置
+data:
+  source: "annotated_papers"  # 标注的论文数据
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  augmentation: true  # 是否进行数据增强
+
+# 模型配置
+models:
+  bert_ner:
+    model_name: "bert-base-uncased"
+    num_labels: 9
+    max_length: 512
+    batch_size: 16
+    epochs: 10
+    learning_rate: 2e-5
+  
+  gnn_relation:
+    input_dim: 148
+    hidden_dim: 128
+    output_dim: 10
+    num_heads: 4
+    batch_size: 32
+    epochs: 50
+    learning_rate: 0.001
+
+# 评估配置
+evaluation:
+  metrics: ["precision", "recall", "f1", "accuracy"]
+  methods_to_compare: ["regex", "bert", "hybrid"]
+  confidence_threshold: 0.5
+
+# 消融实验配置
+ablation:
+  ner_components: ["embedding", "context", "type_features"]
+  re_components: ["gnn_layers", "edge_features", "classifier"]
+  features_to_ablate: ["textual", "positional", "type"]
+
+# 输出配置
+output:
+  format: ["json", "csv", "html"]
+  visualization: true
+  save_models: true 

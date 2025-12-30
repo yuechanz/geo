@@ -1,0 +1,89 @@
+2025-12-29 17:05:57,614 - __main__ - INFO - 日志系统初始化完成
+2025-12-29 17:05:57,618 - __main__ - INFO - NER配置加载成功: configs/ner_config.yaml
+2025-12-29 17:05:57,747 - __main__ - INFO - DeepSeek提取器初始化成功
+2025-12-29 17:05:57,752 - src.domain.geopolymer_ontology - INFO - 加载本体文件: materials.yaml
+2025-12-29 17:05:57,755 - src.domain.geopolymer_ontology - INFO - 加载本体文件: properties.yaml
+2025-12-29 17:05:57,759 - src.domain.geopolymer_ontology - INFO - 加载本体文件: processes.yaml
+2025-12-29 17:05:57,760 - __main__ - INFO - 所有组件初始化完成
+2025-12-29 17:05:57,760 - __main__ - INFO - 输出目录创建完成: ./outputs
+2025-12-29 17:06:00,030 - __main__ - INFO - 找到 5 个PDF文件
+2025-12-29 17:06:00,031 - __main__ - INFO - 开始处理: A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 17:06:00,031 - __main__ - INFO - 开始处理PDF文件: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 17:06:00,033 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 17:06:00,128 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 17:06:01,200 - __main__ - INFO - 解析结果: 9 页文本
+2025-12-29 17:06:01,201 - __main__ - INFO - 解析结果: 0 个表格
+2025-12-29 17:06:01,241 - __main__ - INFO - 开始DeepSeek提取，文本长度: 38547 字符
+2025-12-29 17:06:01,247 - src.llm_extractor - INFO - 处理第1/4段文本，长度: 13201字符
+2025-12-29 17:06:01,795 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-29 17:06:01,797 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 400 - {'requestId': '3a9ccef5-4647-921a-ad90-44962e400e82', 'code': 'InvalidParameter', 'message': 'No static resource api-openai/v1/chat/completions/chat/completions.'}
+2025-12-29 17:06:01,797 - __main__ - INFO - DeepSeek提取完成: 0 实体, 0 关系
+2025-12-29 17:06:01,810 - __main__ - INFO - PDF处理完成: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 17:06:01,810 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 17:06:01,810 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 17:06:01,810 - __main__ - INFO - 完成处理: A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 17:06:01,810 - __main__ - INFO - 开始处理: Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 17:06:01,811 - __main__ - INFO - 开始处理PDF文件: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 17:06:01,812 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 17:06:01,842 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 17:06:02,743 - __main__ - INFO - 解析结果: 8 页文本
+2025-12-29 17:06:02,744 - __main__ - INFO - 解析结果: 5 个表格
+2025-12-29 17:06:02,783 - __main__ - INFO - 开始DeepSeek提取，文本长度: 38837 字符
+2025-12-29 17:06:02,788 - src.llm_extractor - INFO - 处理第1/4段文本，长度: 13707字符
+2025-12-29 17:06:02,969 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-29 17:06:02,970 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 400 - {'requestId': '028459e5-f2f0-9f99-a6d9-cf410997402f', 'code': 'InvalidParameter', 'message': 'No static resource api-openai/v1/chat/completions/chat/completions.'}
+2025-12-29 17:06:02,971 - __main__ - INFO - DeepSeek提取完成: 0 实体, 0 关系
+2025-12-29 17:06:02,992 - __main__ - INFO - PDF处理完成: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 17:06:02,992 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 17:06:02,992 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 17:06:02,992 - __main__ - INFO - 完成处理: Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 17:06:02,992 - __main__ - INFO - 开始处理: Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 17:06:02,993 - __main__ - INFO - 开始处理PDF文件: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 17:06:02,994 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 17:06:03,047 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 17:06:05,368 - __main__ - INFO - 解析结果: 16 页文本
+2025-12-29 17:06:05,368 - __main__ - INFO - 解析结果: 0 个表格
+2025-12-29 17:06:05,447 - __main__ - INFO - 开始DeepSeek提取，文本长度: 80078 字符
+2025-12-29 17:06:05,455 - src.llm_extractor - INFO - 处理第1/7段文本，长度: 15548字符
+2025-12-29 17:06:05,640 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-29 17:06:05,641 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 400 - {'requestId': 'c7ad7973-61dd-9469-898a-d8e82077b84e', 'code': 'InvalidParameter', 'message': 'No static resource api-openai/v1/chat/completions/chat/completions.'}
+2025-12-29 17:06:05,642 - __main__ - INFO - DeepSeek提取完成: 0 实体, 0 关系
+2025-12-29 17:06:05,659 - __main__ - INFO - PDF处理完成: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 17:06:05,660 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 17:06:05,660 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 17:06:05,660 - __main__ - INFO - 完成处理: Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 17:06:05,660 - __main__ - INFO - 开始处理: Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 17:06:05,661 - __main__ - INFO - 开始处理PDF文件: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 17:06:05,662 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 17:06:05,724 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 17:06:09,151 - __main__ - INFO - 解析结果: 16 页文本
+2025-12-29 17:06:09,151 - __main__ - INFO - 解析结果: 5 个表格
+2025-12-29 17:06:09,235 - __main__ - INFO - 开始DeepSeek提取，文本长度: 86347 字符
+2025-12-29 17:06:09,245 - src.llm_extractor - INFO - 处理第1/7段文本，长度: 13824字符
+2025-12-29 17:06:09,417 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-29 17:06:09,418 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 400 - {'requestId': 'd0a56bfd-6a82-90a0-bb3c-a7dbfeca8ee1', 'code': 'InvalidParameter', 'message': 'No static resource api-openai/v1/chat/completions/chat/completions.'}
+2025-12-29 17:06:09,419 - __main__ - INFO - DeepSeek提取完成: 0 实体, 0 关系
+2025-12-29 17:06:09,462 - __main__ - INFO - PDF处理完成: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 17:06:09,462 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 17:06:09,463 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 17:06:09,463 - __main__ - INFO - 完成处理: Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 17:06:09,463 - __main__ - INFO - 开始处理: The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 17:06:09,463 - __main__ - INFO - 开始处理PDF文件: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 17:06:09,464 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 17:06:09,498 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 17:06:10,771 - __main__ - INFO - 解析结果: 10 页文本
+2025-12-29 17:06:10,772 - __main__ - INFO - 解析结果: 1 个表格
+2025-12-29 17:06:10,816 - __main__ - INFO - 开始DeepSeek提取，文本长度: 45978 字符
+2025-12-29 17:06:10,822 - src.llm_extractor - INFO - 处理第1/4段文本，长度: 13520字符
+2025-12-29 17:06:11,018 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-29 17:06:11,018 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 400 - {'requestId': '3fabdc92-097c-942c-8e5d-7d5fdf6946d6', 'code': 'InvalidParameter', 'message': 'No static resource api-openai/v1/chat/completions/chat/completions.'}
+2025-12-29 17:06:11,019 - __main__ - INFO - DeepSeek提取完成: 0 实体, 0 关系
+2025-12-29 17:06:11,030 - __main__ - INFO - PDF处理完成: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 17:06:11,031 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 17:06:11,031 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 17:06:11,031 - __main__ - INFO - 完成处理: The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 17:06:11,031 - src.processing.excel_exporter - INFO - 开始导出Excel文件: outputs/tables\geopolymer_knowledge_20251229_170611.xlsx
+2025-12-29 17:06:11,032 - src.processing.excel_exporter - INFO - 规则实体数据: 0
+2025-12-29 17:06:11,032 - src.processing.excel_exporter - INFO - LLM实体数据: 0
+2025-12-29 17:06:11,032 - src.processing.excel_exporter - INFO - 总关系数据: 12578
+2025-12-29 17:06:14,868 - src.processing.excel_exporter - INFO - Excel文件已导出: outputs/tables\geopolymer_knowledge_20251229_170611.xlsx

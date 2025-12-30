@@ -1,0 +1,52 @@
+# 碱激发地聚物材料定义
+materials:
+  precursors:
+    fly_ash:
+      aliases: ["fly ash", "FA", "coal fly ash"]
+      categories: ["aluminosilicate", "precursor"]
+      typical_composition:
+        SiO2: "40-60%"
+        Al2O3: "20-30%"
+        Fe2O3: "5-15%"
+        CaO: "1-10%"
+    
+    metakaolin:
+      aliases: ["metakaolin", "MK", "calcined kaolin"]
+      categories: ["aluminosilicate", "precursor"]
+      typical_composition:
+        SiO2: "50-55%"
+        Al2O3: "40-45%"
+    
+    slag:
+      aliases: ["slag", "GGBFS", "ground granulated blast furnace slag"]
+      categories: ["calcium silicate", "precursor"]
+    
+    red_mud:
+      aliases: ["red mud", "bauxite residue"]
+      categories: ["aluminosilicate", "precursor", "waste"]
+  
+  activators:
+    sodium_hydroxide:
+      aliases: ["NaOH", "sodium hydroxide", "caustic soda"]
+      categories: ["alkali activator"]
+    
+    potassium_hydroxide:
+      aliases: ["KOH", "potassium hydroxide"]
+      categories: ["alkali activator"]
+    
+    sodium_silicate:
+      aliases: ["water glass", "sodium silicate", "Na2SiO3"]
+      categories: ["alkali silicate activator"]
+  
+  geopolymers:
+    fly_ash_based:
+      aliases: ["fly ash-based geopolymer", "FA geopolymer"]
+      precursor: "fly_ash"
+    
+    metakaolin_based:
+      aliases: ["metakaolin-based geopolymer", "MK geopolymer"]
+      precursor: "metakaolin"
+    
+    hybrid:
+      aliases: ["hybrid geopolymer", "composite geopolymer"]
+      categories: ["composite", "geopolymer"]

@@ -1,0 +1,8 @@
+2025-12-29 09:55:42,330 - __main__ - INFO - 日志系统初始化完成
+2025-12-29 09:55:42,334 - __main__ - INFO - NER配置加载成功: configs/ner_config.yaml
+2025-12-29 09:55:42,468 - __main__ - INFO - DeepSeek提取器初始化成功
+2025-12-29 09:55:42,473 - src.domain.geopolymer_ontology - INFO - 加载本体文件: materials.yaml
+2025-12-29 09:55:42,476 - src.domain.geopolymer_ontology - INFO - 加载本体文件: properties.yaml
+2025-12-29 09:55:42,479 - src.domain.geopolymer_ontology - INFO - 加载本体文件: processes.yaml
+2025-12-29 09:55:42,480 - __main__ - INFO - 所有组件初始化完成
+2025-12-29 09:55:42,480 - __main__ - INFO - 输出目录创建完成: ./outputs

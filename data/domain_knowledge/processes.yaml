@@ -1,0 +1,65 @@
+# 地聚物制备工艺参数定义
+processes:
+  curing:
+    curing_temperature:
+      aliases: ["curing temperature", "curing temp", "temperature"]
+      unit: "°C"
+      typical_range: [20, 100]
+      description: "地聚物固化温度"
+    
+    curing_time:
+      aliases: ["curing time", "curing period", "time"]
+      unit: "hours"
+      typical_range: [1, 168]
+      description: "地聚物固化时间"
+    
+    curing_humidity:
+      aliases: ["curing humidity", "humidity"]
+      unit: "%"
+      typical_range: [60, 100]
+      description: "地聚物固化湿度"
+  
+  mixing:
+    liquid_solid_ratio:
+      aliases: ["liquid/solid ratio", "L/S ratio", "water/binder ratio"]
+      unit: "-"
+      typical_range: [0.2, 0.6]
+      description: "液固比"
+    
+    si_al_ratio:
+      aliases: ["Si/Al ratio", "Si/Al", "silicon/aluminum ratio"]
+      unit: "-"
+      typical_range: [1.0, 4.0]
+      description: "硅铝比"
+    
+    na_al_ratio:
+      aliases: ["Na/Al ratio", "Na/Al", "sodium/aluminum ratio"]
+      unit: "-"
+      typical_range: [0.5, 2.0]
+      description: "钠铝比"
+  
+  activator:
+    naoh_concentration:
+      aliases: ["NaOH concentration", "alkali concentration", "concentration"]
+      unit: "M"
+      typical_range: [2, 16]
+      description: "NaOH浓度"
+    
+    activator_content:
+      aliases: ["activator content", "alkali content"]
+      unit: "%"
+      typical_range: [5, 20]
+      description: "激发剂含量"
+  
+  processing:
+    mixing_time:
+      aliases: ["mixing time", "mixing duration"]
+      unit: "minutes"
+      typical_range: [2, 30]
+      description: "搅拌时间"
+    
+    molding_pressure:
+      aliases: ["molding pressure", "compaction pressure"]
+      unit: "MPa"
+      typical_range: [0, 10]
+      description: "成型压力"

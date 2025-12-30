@@ -1,0 +1,89 @@
+2025-12-29 16:44:55,304 - __main__ - INFO - 日志系统初始化完成
+2025-12-29 16:44:55,308 - __main__ - INFO - NER配置加载成功: configs/ner_config.yaml
+2025-12-29 16:44:55,441 - __main__ - INFO - DeepSeek提取器初始化成功
+2025-12-29 16:44:55,445 - src.domain.geopolymer_ontology - INFO - 加载本体文件: materials.yaml
+2025-12-29 16:44:55,449 - src.domain.geopolymer_ontology - INFO - 加载本体文件: properties.yaml
+2025-12-29 16:44:55,452 - src.domain.geopolymer_ontology - INFO - 加载本体文件: processes.yaml
+2025-12-29 16:44:55,453 - __main__ - INFO - 所有组件初始化完成
+2025-12-29 16:44:55,453 - __main__ - INFO - 输出目录创建完成: ./outputs
+2025-12-29 16:44:57,304 - __main__ - INFO - 找到 5 个PDF文件
+2025-12-29 16:44:57,305 - __main__ - INFO - 开始处理: A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 16:44:57,305 - __main__ - INFO - 开始处理PDF文件: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 16:44:57,306 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 16:44:57,396 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 16:44:58,441 - __main__ - INFO - 解析结果: 9 页文本
+2025-12-29 16:44:58,441 - __main__ - INFO - 解析结果: 0 个表格
+2025-12-29 16:44:58,480 - __main__ - INFO - 开始DeepSeek提取，文本长度: 38547 字符
+2025-12-29 16:44:58,485 - src.llm_extractor - INFO - 处理第1/4段文本，长度: 13201字符
+2025-12-29 16:44:59,173 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-29 16:44:59,174 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 404 - {'error': {'message': 'The model `deepseek-chat` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': '5c81c1b9-6458-978a-b657-3f3c586973c6'}
+2025-12-29 16:44:59,175 - __main__ - INFO - DeepSeek提取完成: 0 实体, 0 关系
+2025-12-29 16:44:59,189 - __main__ - INFO - PDF处理完成: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 16:44:59,190 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 16:44:59,190 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 16:44:59,190 - __main__ - INFO - 完成处理: A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 16:44:59,190 - __main__ - INFO - 开始处理: Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 16:44:59,190 - __main__ - INFO - 开始处理PDF文件: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 16:44:59,191 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 16:44:59,222 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 16:45:00,077 - __main__ - INFO - 解析结果: 8 页文本
+2025-12-29 16:45:00,078 - __main__ - INFO - 解析结果: 5 个表格
+2025-12-29 16:45:00,120 - __main__ - INFO - 开始DeepSeek提取，文本长度: 38837 字符
+2025-12-29 16:45:00,126 - src.llm_extractor - INFO - 处理第1/4段文本，长度: 13707字符
+2025-12-29 16:45:00,181 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-29 16:45:00,181 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 404 - {'error': {'message': 'The model `deepseek-chat` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': '7318602c-8fa8-901e-913b-ad87968730b5'}
+2025-12-29 16:45:00,182 - __main__ - INFO - DeepSeek提取完成: 0 实体, 0 关系
+2025-12-29 16:45:00,197 - __main__ - INFO - PDF处理完成: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 16:45:00,198 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 16:45:00,198 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 16:45:00,198 - __main__ - INFO - 完成处理: Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 16:45:00,198 - __main__ - INFO - 开始处理: Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 16:45:00,199 - __main__ - INFO - 开始处理PDF文件: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 16:45:00,200 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 16:45:00,255 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 16:45:02,595 - __main__ - INFO - 解析结果: 16 页文本
+2025-12-29 16:45:02,596 - __main__ - INFO - 解析结果: 0 个表格
+2025-12-29 16:45:02,674 - __main__ - INFO - 开始DeepSeek提取，文本长度: 80078 字符
+2025-12-29 16:45:02,682 - src.llm_extractor - INFO - 处理第1/7段文本，长度: 15548字符
+2025-12-29 16:45:02,737 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-29 16:45:02,738 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 404 - {'error': {'message': 'The model `deepseek-chat` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': 'ce6de152-81f0-90e9-abf3-d30637884e6a'}
+2025-12-29 16:45:02,739 - __main__ - INFO - DeepSeek提取完成: 0 实体, 0 关系
+2025-12-29 16:45:02,757 - __main__ - INFO - PDF处理完成: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 16:45:02,757 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 16:45:02,757 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 16:45:02,758 - __main__ - INFO - 完成处理: Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 16:45:02,758 - __main__ - INFO - 开始处理: Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 16:45:02,758 - __main__ - INFO - 开始处理PDF文件: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 16:45:02,759 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 16:45:02,820 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 16:45:06,059 - __main__ - INFO - 解析结果: 16 页文本
+2025-12-29 16:45:06,059 - __main__ - INFO - 解析结果: 5 个表格
+2025-12-29 16:45:06,141 - __main__ - INFO - 开始DeepSeek提取，文本长度: 86347 字符
+2025-12-29 16:45:06,151 - src.llm_extractor - INFO - 处理第1/7段文本，长度: 13824字符
+2025-12-29 16:45:06,206 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-29 16:45:06,207 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 404 - {'error': {'message': 'The model `deepseek-chat` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': 'c8257393-b49f-9d7a-a49f-afd756f8f65d'}
+2025-12-29 16:45:06,208 - __main__ - INFO - DeepSeek提取完成: 0 实体, 0 关系
+2025-12-29 16:45:06,255 - __main__ - INFO - PDF处理完成: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 16:45:06,256 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 16:45:06,256 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 16:45:06,256 - __main__ - INFO - 完成处理: Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 16:45:06,256 - __main__ - INFO - 开始处理: The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 16:45:06,256 - __main__ - INFO - 开始处理PDF文件: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 16:45:06,257 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 16:45:06,290 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 16:45:07,452 - __main__ - INFO - 解析结果: 10 页文本
+2025-12-29 16:45:07,452 - __main__ - INFO - 解析结果: 1 个表格
+2025-12-29 16:45:07,495 - __main__ - INFO - 开始DeepSeek提取，文本长度: 45978 字符
+2025-12-29 16:45:07,501 - src.llm_extractor - INFO - 处理第1/4段文本，长度: 13520字符
+2025-12-29 16:45:07,555 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-29 16:45:07,556 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 404 - {'error': {'message': 'The model `deepseek-chat` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': '9a8ba6fb-2a6f-95e2-bd78-0719bb139691'}
+2025-12-29 16:45:07,557 - __main__ - INFO - DeepSeek提取完成: 0 实体, 0 关系
+2025-12-29 16:45:07,571 - __main__ - INFO - PDF处理完成: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 16:45:07,571 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 16:45:07,571 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 16:45:07,572 - __main__ - INFO - 完成处理: The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 16:45:07,572 - src.processing.excel_exporter - INFO - 开始导出Excel文件: outputs/tables\geopolymer_knowledge_20251229_164507.xlsx
+2025-12-29 16:45:07,572 - src.processing.excel_exporter - INFO - 规则实体数据: 0
+2025-12-29 16:45:07,572 - src.processing.excel_exporter - INFO - LLM实体数据: 0
+2025-12-29 16:45:07,572 - src.processing.excel_exporter - INFO - 总关系数据: 12578
+2025-12-29 16:45:11,249 - src.processing.excel_exporter - INFO - Excel文件已导出: outputs/tables\geopolymer_knowledge_20251229_164507.xlsx

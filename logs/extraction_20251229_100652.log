@@ -1,0 +1,89 @@
+2025-12-29 10:06:52,818 - __main__ - INFO - 日志系统初始化完成
+2025-12-29 10:06:52,822 - __main__ - INFO - NER配置加载成功: configs/ner_config.yaml
+2025-12-29 10:06:52,962 - __main__ - INFO - DeepSeek提取器初始化成功
+2025-12-29 10:06:52,966 - src.domain.geopolymer_ontology - INFO - 加载本体文件: materials.yaml
+2025-12-29 10:06:52,969 - src.domain.geopolymer_ontology - INFO - 加载本体文件: properties.yaml
+2025-12-29 10:06:52,973 - src.domain.geopolymer_ontology - INFO - 加载本体文件: processes.yaml
+2025-12-29 10:06:52,973 - __main__ - INFO - 所有组件初始化完成
+2025-12-29 10:06:52,974 - __main__ - INFO - 输出目录创建完成: ./outputs
+2025-12-29 10:06:55,690 - __main__ - INFO - 找到 5 个PDF文件
+2025-12-29 10:06:55,690 - __main__ - INFO - 开始处理: A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 10:06:55,690 - __main__ - INFO - 开始处理PDF文件: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 10:06:55,695 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 10:06:55,783 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 10:06:56,837 - __main__ - INFO - 解析结果: 9 页文本
+2025-12-29 10:06:56,837 - __main__ - INFO - 解析结果: 0 个表格
+2025-12-29 10:06:56,875 - __main__ - INFO - 开始DeepSeek提取，文本长度: 38547 字符
+2025-12-29 10:06:56,887 - src.llm_extractor - INFO - 处理第1/4段文本，长度: 13201字符
+2025-12-29 10:06:59,082 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 402 Payment Required"
+2025-12-29 10:06:59,085 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 402 - {'error': {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-29 10:06:59,085 - __main__ - ERROR - DeepSeek提取失败: 'DeepSeekExtractor' object has no attribute 'normalize_llm_entities'
+2025-12-29 10:06:59,104 - __main__ - INFO - PDF处理完成: data/pdfs\A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 10:06:59,104 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 10:06:59,104 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 10:06:59,104 - __main__ - INFO - 完成处理: A mix design procedure for geopolymer concrete with fly ash.pdf
+2025-12-29 10:06:59,104 - __main__ - INFO - 开始处理: Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 10:06:59,104 - __main__ - INFO - 开始处理PDF文件: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 10:06:59,105 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 10:06:59,133 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 10:07:00,005 - __main__ - INFO - 解析结果: 8 页文本
+2025-12-29 10:07:00,006 - __main__ - INFO - 解析结果: 5 个表格
+2025-12-29 10:07:00,043 - __main__ - INFO - 开始DeepSeek提取，文本长度: 38837 字符
+2025-12-29 10:07:00,049 - src.llm_extractor - INFO - 处理第1/4段文本，长度: 13707字符
+2025-12-29 10:07:00,479 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 402 Payment Required"
+2025-12-29 10:07:00,481 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 402 - {'error': {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-29 10:07:00,481 - __main__ - ERROR - DeepSeek提取失败: 'DeepSeekExtractor' object has no attribute 'normalize_llm_entities'
+2025-12-29 10:07:00,505 - __main__ - INFO - PDF处理完成: data/pdfs\Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 10:07:00,505 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 10:07:00,506 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 10:07:00,506 - __main__ - INFO - 完成处理: Effect of sodium hydroxide concentration on chloride penetration and steel corrosion of fly ash-based geopolymer concrete under marine site.pdf
+2025-12-29 10:07:00,506 - __main__ - INFO - 开始处理: Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 10:07:00,506 - __main__ - INFO - 开始处理PDF文件: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 10:07:00,508 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 10:07:00,557 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 10:07:02,833 - __main__ - INFO - 解析结果: 16 页文本
+2025-12-29 10:07:02,834 - __main__ - INFO - 解析结果: 0 个表格
+2025-12-29 10:07:02,916 - __main__ - INFO - 开始DeepSeek提取，文本长度: 80078 字符
+2025-12-29 10:07:02,925 - src.llm_extractor - INFO - 处理第1/7段文本，长度: 15548字符
+2025-12-29 10:07:03,304 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 402 Payment Required"
+2025-12-29 10:07:03,306 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 402 - {'error': {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-29 10:07:03,307 - __main__ - ERROR - DeepSeek提取失败: 'DeepSeekExtractor' object has no attribute 'normalize_llm_entities'
+2025-12-29 10:07:03,329 - __main__ - INFO - PDF处理完成: data/pdfs\Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 10:07:03,329 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 10:07:03,329 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 10:07:03,329 - __main__ - INFO - 完成处理: Explicit gradient boosting machine for accurate compressive strength prediction.pdf
+2025-12-29 10:07:03,329 - __main__ - INFO - 开始处理: Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 10:07:03,329 - __main__ - INFO - 开始处理PDF文件: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 10:07:03,330 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 10:07:03,393 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 10:07:06,701 - __main__ - INFO - 解析结果: 16 页文本
+2025-12-29 10:07:06,702 - __main__ - INFO - 解析结果: 5 个表格
+2025-12-29 10:07:06,787 - __main__ - INFO - 开始DeepSeek提取，文本长度: 86347 字符
+2025-12-29 10:07:06,797 - src.llm_extractor - INFO - 处理第1/7段文本，长度: 13824字符
+2025-12-29 10:07:07,176 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 402 Payment Required"
+2025-12-29 10:07:07,178 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 402 - {'error': {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-29 10:07:07,179 - __main__ - ERROR - DeepSeek提取失败: 'DeepSeekExtractor' object has no attribute 'normalize_llm_entities'
+2025-12-29 10:07:07,232 - __main__ - INFO - PDF处理完成: data/pdfs\Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 10:07:07,232 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 10:07:07,233 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 10:07:07,233 - __main__ - INFO - 完成处理: Factors influencing the performance of biomass fly ash-based geopolymers.pdf
+2025-12-29 10:07:07,233 - __main__ - INFO - 开始处理: The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 10:07:07,233 - __main__ - INFO - 开始处理PDF文件: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 10:07:07,234 - src.pipeline.pdf_parser - INFO - 正在提取文本: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 10:07:07,266 - src.pipeline.pdf_parser - INFO - 正在提取表格: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 10:07:08,441 - __main__ - INFO - 解析结果: 10 页文本
+2025-12-29 10:07:08,441 - __main__ - INFO - 解析结果: 1 个表格
+2025-12-29 10:07:08,486 - __main__ - INFO - 开始DeepSeek提取，文本长度: 45978 字符
+2025-12-29 10:07:08,491 - src.llm_extractor - INFO - 处理第1/4段文本，长度: 13520字符
+2025-12-29 10:07:08,867 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 402 Payment Required"
+2025-12-29 10:07:08,868 - src.llm_extractor - ERROR - DeepSeek提取失败: Error code: 402 - {'error': {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-29 10:07:08,868 - __main__ - ERROR - DeepSeek提取失败: 'DeepSeekExtractor' object has no attribute 'normalize_llm_entities'
+2025-12-29 10:07:08,880 - __main__ - INFO - PDF处理完成: data/pdfs\The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 10:07:08,881 - __main__ - INFO - 提取统计: 0 材料, 0 性能, 0 成分, 0 工艺
+2025-12-29 10:07:08,881 - __main__ - INFO - DeepSeek提取统计: 0 实体, 0 关系
+2025-12-29 10:07:08,881 - __main__ - INFO - 完成处理: The mechanical properties of fly ash-based geopolymer concrete with alkaline activators.pdf
+2025-12-29 10:07:08,882 - src.processing.excel_exporter - INFO - 开始导出Excel文件: outputs/tables\geopolymer_knowledge_20251229_100708.xlsx
+2025-12-29 10:07:08,882 - src.processing.excel_exporter - INFO - 规则实体数据: 0
+2025-12-29 10:07:08,882 - src.processing.excel_exporter - INFO - LLM实体数据: 0
+2025-12-29 10:07:08,882 - src.processing.excel_exporter - INFO - 总关系数据: 12578
+2025-12-29 10:07:12,628 - src.processing.excel_exporter - INFO - Excel文件已导出: outputs/tables\geopolymer_knowledge_20251229_100708.xlsx

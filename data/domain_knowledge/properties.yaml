@@ -1,0 +1,54 @@
+# 地聚物性能参数定义
+properties:
+  mechanical:
+    compressive_strength:
+      aliases: ["compressive strength", "CS", "fc"]
+      unit: "MPa"
+      typical_range: [20, 120]
+    
+    tensile_strength:
+      aliases: ["tensile strength", "TS", "ft"]
+      unit: "MPa"
+      typical_range: [2, 10]
+    
+    flexural_strength:
+      aliases: ["flexural strength", "modulus of rupture", "MOR"]
+      unit: "MPa"
+      typical_range: [5, 15]
+  
+  physical:
+    density:
+      aliases: ["density", "bulk density"]
+      unit: "g/cm³"
+      typical_range: [1.5, 2.5]
+    
+    porosity:
+      aliases: ["porosity", "total porosity"]
+      unit: "%"
+      typical_range: [10, 40]
+    
+    water_absorption:
+      aliases: ["water absorption", "WA"]
+      unit: "%"
+      typical_range: [5, 20]
+  
+  thermal:
+    thermal_conductivity:
+      aliases: ["thermal conductivity", "lambda", "k-value"]
+      unit: "W/m·K"
+      typical_range: [0.2, 0.8]
+    
+    thermal_stability:
+      aliases: ["thermal stability", "heat resistance"]
+      unit: "°C"
+      typical_range: [800, 1200]
+  
+  durability:
+    acid_resistance:
+      aliases: ["acid resistance", "chemical resistance"]
+    
+    sulfate_resistance:
+      aliases: ["sulfate resistance"]
+    
+    freeze_thaw_resistance:
+      aliases: ["freeze-thaw resistance", "frost resistance"]

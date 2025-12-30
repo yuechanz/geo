@@ -1,0 +1,90 @@
+# 正则表达式
+patterns:
+  # 材料成分
+  composition:
+    - pattern: "(?:SiO2|Al2O3|Fe2O3|CaO|MgO|Na2O|K2O|TiO2|P2O5|SO3|LOI)\\s*[:=]?\\s*[\\d.]+(?:\\s*±\\s*[\\d.]+)?\\s*(?:wt%|mass%|wt\\.%|mass\\.%|%)"
+      type: "chemical_composition"
+    
+    - pattern: "[\\d.]+(?:\\s*±\\s*[\\d.]+)?\\s*(?:wt%|mass%|%)\\s+(?:SiO2|Al2O3|Fe2O3|CaO|MgO|Na2O|K2O|TiO2|P2O5|SO3|LOI)"
+      type: "chemical_composition"
+    
+    - pattern: "(?:SiO2|Al2O3|Fe2O3|CaO|MgO|Na2O|K2O|TiO2|P2O5|SO3|LOI)\\s+content\\s+[\\d.]+(?:\\s*±\\s*[\\d.]+)?\\s*%"
+      type: "chemical_composition"
+  
+  # 性能参数
+  property:
+    # 模式1: 通用数值+单位模式
+    - pattern: "[\\d.]+(?:\\s*±\\s*[\\d.]+)?\\s*(?:MPa|GPa|kPa|N/mm²|g/cm³|g/cm3|kg/m³|kg/m3|%|W/m·K|W/mK)"
+      type: "material_property_generic"
+    
+    # 模式2: 明确的性能参数
+    - pattern: "(?:compressive\\s+strength|tensile\\s+strength|flexural\\s+strength|density|porosity|water\\s+absorption|thermal\\s+conductivity)\\s*[:=]?\\s*[\\d.]+(?:\\s*±\\s*[\\d.]+)?"
+      type: "material_property"
+    
+    # 模式3: "strength of 45 MPa" 格式
+    - pattern: "(?:strength|density|porosity|absorption|conductivity)\\s+(?:of|was|is)\\s+[\\d.]+(?:\\s*±\\s*[\\d.]+)?\\s*(?:MPa|GPa|kPa|N/mm²|g/cm³|g/cm3|kg/m³|kg/m3|%|W/m·K|W/mK)?"
+      type: "material_property"
+    
+    # 模式4: 性能参数缩写
+    - pattern: "\\b(?:CS|TS|FS|UCS|STS|D|ρ|n|WA|λ|k)\\s*[:=]?\\s*[\\d.]+"
+      type: "material_property_abbr"
+    
+    # 模式5: 数值在前的性能参数
+    - pattern: "[\\d.]+(?:\\s*±\\s*[\\d.]+)?\\s*(?:MPa|GPa|g/cm³|%|W/m·K)\\s+(?:compressive|tensile|flexural|shear)?\\s*(?:strength|density|porosity|conductivity)"
+      type: "material_property_numerical"
+  
+  # 工艺参数模式
+  process:
+    # 模式1: 温度相关
+    - pattern: "[\\d.]+(?:\\s*±\\s*[\\d.]+)?\\s*(?:°C|℃|K)(?:\\s*(?:for|and)\\s+[\\d.]+(?:\\s*±\\s*[\\d.]+)?\\s*(?:h|hours|days|minutes|min))?"
+      type: "process_temperature"
+    
+    # 模式2: 时间相关
+    - pattern: "[\\d.]+(?:\\s*±\\s*[\\d.]+)?\\s*(?:h|hours|days|d|minutes|min|s|seconds)(?:\\s*(?:at|and)\\s+[\\d.]+(?:\\s*±\\s*[\\d.]+)?\\s*(?:°C|℃|K))?"
+      type: "process_time"
+    
+    # 模式3: 比例相关
+    - pattern: "[\\d.]+(?:\\s*±\\s*[\\d.]+)?(?:\\s*(?:liquid/solid|L/S|water/solid|Si/Al|Na/Al|SiO2/Al2O3|Na2O/Al2O3))"
+      type: "process_ratio"
+    
+    # 模式4: 浓度相关
+    - pattern: "[\\d.]+(?:\\s*±\\s*[\\d.]+)?\\s*(?:M|mol/L|mol\\.L⁻¹)(?:\\s*(?:NaOH|KOH|alkali))?"
+      type: "process_concentration"
+    
+    # 模式5: 明确的工艺参数
+    - pattern: "(?:curing\\s+temperature|curing\\s+time|liquid/solid\\s+ratio|Si/Al\\s+ratio|NaOH\\s+concentration)\\s*[:=]?\\s*[\\d.]+"
+      type: "process_parameter"
+    
+    # 模式6: 固化条件
+    - pattern: "cured\\s+at\\s*[\\d.]+\\s*(?:°C|℃)\\s+for\\s*[\\d.]+\\s*(?:h|hours)"
+      type: "process_condition"
+  
+  # 材料模式
+  material:
+    # 模式1: 有明确上下文的材料名称
+    - pattern: "\\b(?:fly\\s+ash|metakaolin|slag|red\\s+mud|rice\\s+husk\\s+ash|silica\\s+fume)\\b(?=\\s*(?:based|content|ratio|with|and|or|\\-|sample|specimen|powder))"
+      type: "material_name"
+      case_sensitive: false
+    
+    # 模式2: 明确的材料类型
+    - pattern: "\\b(?:geopolymer\\s+concrete|geopolymer\\s+mortar|geopolymer\\s+paste|alkali-activated\\s+material)\\b"
+      type: "material_name"
+      case_sensitive: false
+    
+    # 模式3: 激发剂（有上下文限制）
+    - pattern: "\\b(?:NaOH|KOH|sodium\\s+silicate|water\\s+glass)\\b(?=\\s*(?:solution|activator|concentration))"
+      type: "material_name"
+      case_sensitive: false
+    
+    # 模式4: 混合材料
+    - pattern: "\\b(?:FA-MK|FA-slag|MK-slag|hybrid\\s+geopolymer|binary\\s+geopolymer|ternary\\s+geopolymer)\\b"
+      type: "material_name"
+      case_sensitive: false
+
+# 上下文窗口大小
+context_window: 100
+
+# 实体链接配置
+entity_linking:
+  similarity_threshold: 0.7
+  use_fuzzy_match: true

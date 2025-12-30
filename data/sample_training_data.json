@@ -1,0 +1,341 @@
+[
+  {
+    "text": "Fly ash-based geopolymer shows compressive strength of 45.2 MPa.",
+    "labels": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      0,
+      4,
+      4,
+      4,
+      4,
+      4,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      9,
+      10,
+      10,
+      10,
+      0,
+      11,
+      12,
+      12,
+      0
+    ],
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Fly a",
+        "type": "MATERIAL"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "text": "h",
+        "type": "UNIT"
+      },
+      {
+        "start": 14,
+        "end": 24,
+        "text": "geopolymer",
+        "type": "MATERIAL"
+      },
+      {
+        "start": 26,
+        "end": 27,
+        "text": "h",
+        "type": "UNIT"
+      },
+      {
+        "start": 31,
+        "end": 43,
+        "text": "compressive ",
+        "type": "PROPERTY"
+      },
+      {
+        "start": 44,
+        "end": 49,
+        "text": "treng",
+        "type": "PROPERTY"
+      },
+      {
+        "start": 50,
+        "end": 51,
+        "text": "h",
+        "type": "UNIT"
+      },
+      {
+        "start": 55,
+        "end": 59,
+        "text": "45.2",
+        "type": "VALUE"
+      },
+      {
+        "start": 60,
+        "end": 63,
+        "text": "MPa",
+        "type": "UNIT"
+      }
+    ]
+  },
+  {
+    "text": "Curing temperature 60°C for 24 hours with SiO2 content 52.3%.",
+    "labels": [
+      5,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      0,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      0,
+      9,
+      0,
+      11,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9,
+      10,
+      0,
+      11,
+      12,
+      12,
+      12,
+      12,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      7,
+      8,
+      8,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9,
+      10,
+      10,
+      0,
+      11,
+      0
+    ],
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Curing ",
+        "type": "PROCESS"
+      },
+      {
+        "start": 8,
+        "end": 18,
+        "text": "emperature",
+        "type": "PROCESS"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "text": "6",
+        "type": "VALUE"
+      },
+      {
+        "start": 21,
+        "end": 23,
+        "text": "°C",
+        "type": "UNIT"
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "text": "24",
+        "type": "VALUE"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "text": "hours",
+        "type": "UNIT"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "text": "h",
+        "type": "UNIT"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "SiO2",
+        "type": "COMPOSITION"
+      },
+      {
+        "start": 55,
+        "end": 58,
+        "text": "52.",
+        "type": "VALUE"
+      },
+      {
+        "start": 59,
+        "end": 60,
+        "text": "%",
+        "type": "UNIT"
+      }
+    ]
+  },
+  {
+    "text": "Metakaolin and slag mixture density is 2.1 g/cm³.",
+    "labels": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      0,
+      0,
+      0,
+      0,
+      9,
+      10,
+      10,
+      0,
+      11,
+      12,
+      12,
+      12,
+      12,
+      0
+    ],
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "Metakaolin",
+        "type": "MATERIAL"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "text": "slag",
+        "type": "MATERIAL"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "text": "density",
+        "type": "PROPERTY"
+      },
+      {
+        "start": 39,
+        "end": 42,
+        "text": "2.1",
+        "type": "VALUE"
+      },
+      {
+        "start": 43,
+        "end": 48,
+        "text": "g/cm³",
+        "type": "UNIT"
+      }
+    ]
+  }
+]

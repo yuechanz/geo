@@ -1,0 +1,48 @@
+# PDF解析配置
+pdf_parser:
+  text_extraction: true
+  table_extraction: true
+  image_extraction: false
+  ocr_enabled: false
+
+# LLM提取配置
+llm:
+  enabled: true  # 是否启用LLM提取
+  provider: "deepseek"  # 提供商
+  api_key: "sk-025779a6d56a4a41a976724a32039870"  # 在此处填入你的DeepSeek API密钥
+  base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"  # DeepSeek API地址
+  model: "deepseek-chat"  # 模型名称
+  temperature: 0.1
+  max_tokens: 4000
+  segment_size: 4000  # 分段大小（tokens）
+
+# 路径配置
+paths:
+  pdf_input: "D:/geopolymer_extractor/data/pdfs"
+  output_dir: "./outputs"
+
+# 实体提取配置
+entities:
+  material: true
+  property: true
+  process: true
+  composition: true
+  condition: true
+
+# 表格处理配置
+tables:
+  detect_headers: true
+  merge_cells: true
+  min_table_size: 2
+
+# 输出配置
+output:
+  format: "excel"
+  sheets:
+    - "materials"
+    - "properties"
+    - "processes"
+    - "relations"
+    - "llm_entities"
+    - "llm_relations"
+  save_intermediate: true
